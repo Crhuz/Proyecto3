@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de Parqueos en Tiempo Real</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode">
+    <main class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="title">Monitor de Parqueos</h1>
+            <p class="subtitle">Estado en tiempo real de los espacios de estacionamiento</p>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-content">
+                    <p class="stat-label">Total</p>
+                    <p class="stat-value">8</p>
+                </div>
+                <div class="stat-icon stat-icon-primary">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 16H9m5 0h.01M9 16h.01M7 2h10a2 2 0 012 2v12a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2z"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-content">
+                    <p class="stat-label">Disponibles</p>
+                    <p class="stat-value stat-value-available" id="availableCount">8</p>
+                </div>
+                <div class="stat-icon stat-icon-available">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 16H9m5 0h.01M9 16h.01M7 2h10a2 2 0 012 2v12a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2z"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-content">
+                    <p class="stat-label">Ocupados</p>
+                    <p class="stat-value stat-value-occupied" id="occupiedCount">0</p>
+                </div>
+                <div class="stat-icon stat-icon-occupied">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 16H9m5 0h.01M9 16h.01M7 2h10a2 2 0 012 2v12a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2z"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Time Display -->
+        <div class="time-display">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span id="currentTime">Última actualización: 00:00:00</span>
+        </div>
+
+        <!-- Parking Grid -->
+        <div class="parking-grid" id="parkingGrid">
+            <!-- Los parqueos se generarán con JavaScript -->
+        </div>
+
+        <!-- Legend -->
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color available"></div>
+                <span>Disponible</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color occupied"></div>
+                <span>Ocupado</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
